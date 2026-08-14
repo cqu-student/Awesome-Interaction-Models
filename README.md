@@ -32,6 +32,8 @@
 | Date | Title | Paper | Code | Comment |
 |------|-------|-------|------|---------|
 | 2026-03 | MIBench: Evaluating LMMs on Multimodal Interaction | [Paper](https://arxiv.org/abs/2603.13427) | - | 面向多模态交互能力的综合评测基准，10000+ 视觉-文本上下文对，覆盖32个任务，从视觉/文本信息溯源和联合协同三个维度分级评估LMM的识别、理解与推理能力 |
+| 2025-03 | ViSpeak: Visual Instruction Feedback in Streaming Videos | [Paper](https://arxiv.org/abs/2503.12769) | - | 提出视觉指令反馈任务，使模型从视觉内容中感知手势等指令并主动发起交互；定义 7 个关键子任务，发布 ViSpeak-Instruct 训练集与 ViSpeak-Bench 评测集，并推出达到 GPT-4o 级性能的流式视频理解模型 |
+| 2024-11 | StreamingBench: Assessing the Gap for MLLMs to Achieve Streaming Video Understanding | [Paper](https://arxiv.org/abs/2411.03628) | - | 首个面向 MLLM 流式视频理解能力的综合评测基准，从实时视觉理解、全源理解和上下文理解三个维度，覆盖 18 个任务、900 视频与 4500 条人工标注问答；实验表明 Gemini 1.5 Pro 和 GPT-4o 等最先进模型仍显著低于人类水平 |
 
 ---
 
@@ -80,6 +82,7 @@
 
 | Date | Title | Paper | Code | Comment |
 |------|-------|-------|------|---------|
+| 2026-08 | AVA-Encoder: Towards Agent-Native Video Representation Learning | [Paper](https://arxiv.org/abs/2608.12313) | - | 面向 Agent 的视频表征学习，通过 Agentic Video Auto-Encoder 将视频转换为知识图谱(KG)并重构回视频，使创意智能体能理解、查询和编辑结构化电影内容；较最强基线提升 20.7 个百分点，并发布电影级 KG 数据集与重建评测基准 |
 | 2026-07 | Open-AoE: An Open Egocentric Manipulation Dataset and Toolchain for Embodied Learning | [Paper](https://arxiv.org/abs/2607.14183) | [Code](https://github.com/ant-research/Open-AoE) | 开源以自我为中心操控数据集与工具链，含2000+小时操控视频，500+位贡献者采集，提供手部姿态、相机轨迹与原子动作标注，覆盖从手机采集到VLA/世界模型训练的全流程 |
 | 2026-07 | Vidu S1: A Real-Time Interactive Video Generation Model | [Paper](https://arxiv.org/abs/2607.03118) | [Demo](https://vidu.com/vidu-stream) | 实时交互视频生成，支持语音控制数字角色，540p下最高42FPS无限长度生成，消费级GPU即可运行 |
 | 2026-06 | LiveStarPro: Proactive Streaming Video Understanding with Hierarchical Memory | [Paper](https://arxiv.org/abs/2606.17798) | [Code](https://github.com/sotayang/LiveStarPro) | 层次化记忆的主动流式视频理解，在连续视频流中自主决策何时发声 |
@@ -92,6 +95,7 @@
 | 2026-05 | OmniInteract: Real-World Streaming Interaction Benchmark | [Paper](https://arxiv.org/abs/2605.26485) | [Code](https://github.com/Lucky-Lance/OmniInteract) | 真实世界流式交互评测基准，考察多模态代理的主动交互能力 |
 | 2026-05 | OmniPro: Omni-Proactive Streaming Video Understanding Benchmark | [Paper](https://arxiv.org/abs/2605.18577) | - | 全模态主动流式视频理解，2700样本，9子任务，84%样本需音频信号 |
 | 2026-05 | Omni-DuplexEval: Evaluating Real-time Duplex Omni-modal Interaction | [Paper](https://arxiv.org/abs/2605.17360) | - | 全双工多模态实时交互评测，660视频9任务 |
+| 2026-05 | StreamPro: From Reactive Perception to Proactive Decision-Making in Streaming Video | [Paper](https://arxiv.org/abs/2605.16381) | - | 将流式视频理解从被动感知推向主动决策，提出 CB-Stream Loss 缓解静默/响应监督失衡，并以多粒度奖励的 GRPO 联合优化响应正确性与时机；在 StreamPro-Bench 上达 41.5，远超此前最优 10.4，且在 StreamingBench-RTVU 上达 78.9 |
 | 2026-05 | VideoSeeker: Agentic Tool Invocation for Instance-level Video | [Paper](https://arxiv.org/abs/2605.16079) | [Page](https://gaotiexinqu.github.io/VideoSeeker/) | 面向实例级视频的智能体工具调用，实现更精细的视频交互检索 |
 | 2026-05 | EgoPro-Bench: Personalized Proactive Interaction in Egocentric Video | [Paper](https://arxiv.org/abs/2605.07299) | - | 以自我为中心视频中的个性化主动交互评测基准 |
 | 2026-04 | VSAS-Bench: Real-Time Evaluation of Visual Streaming Assistant Models | [Paper](https://arxiv.org/abs/2604.07634) | [Code](https://github.com/apple/ml-vsas-bench) | Apple出品，CVPR 2026 Findings，18000+标注 |
@@ -104,6 +108,8 @@
 | 2025-12 | OmniAgent: Audio-Guided Active Perception Agent for Omnimodal Audio-Video Understanding | [Paper](https://arxiv.org/abs/2512.23646) | [Code](https://github.com/KD-TAO/OmniAgent) | 首个音频引导的主动感知代理，动态调度工具实现细粒度音视频推理 |
 | 2025-12 | MMDuet2: Enhancing Proactive Interaction of Video MLLMs with Multi-Turn Reinforcement Learning | [Paper](https://arxiv.org/abs/2512.06810) | [Code](https://github.com/yellow-binary-tree/MMDuet2) | 通过多轮强化学习提升视频多模态大模型主动交互能力 |
 | 2025-11 | LiveCook: Can Multi-Modal LLMs Provide Live Step-by-Step Task Guidance? | [Paper](https://arxiv.org/abs/2511.21998) | - | NeurIPS 2025，实时任务指导 |
+| 2025-10 | StreamingVLM: Real-Time Understanding for Infinite Video Streams | [Paper](https://arxiv.org/abs/2510.09608) | - | 面向无限视频流的实时理解模型，通过复用注意力 sink、近期视觉 token 与文本 token 维护紧凑 KV 缓存，并以短重叠视频块的 SFT 对齐训练与流式推理；ICLR 2026，在 Inf-Streams-Eval 上对 GPT-4o mini 达 66.18% 胜率，单卡 H100 达 8 FPS |
+| 2025-09 | StreamForest: Efficient Online Video Understanding with Persistent Event Memory | [Paper](https://arxiv.org/abs/2509.24871) | - | 面向流式视频理解的高效架构，通过持久事件记忆森林将视频帧自适应组织为事件级树结构，结合细粒度时空窗口实现实时感知与未来预测；NeurIPS 2025 Spotlight，StreamingBench 达 77.3%，1024 token 极端压缩下仍保留 96.8% 平均精度 |
 | 2025-07 | ProactiveVideoQA: A Comprehensive Benchmark Evaluating Proactive Interactions in Video Large Language Models | [Paper](https://arxiv.org/abs/2507.09313) | [Code](https://github.com/yellow-binary-tree/ProactiveVideoQA) | 评估视频大语言模型主动交互能力的综合基准 |
 | 2025-05 | StreamBridge: Turning Your Offline Video Large Language Model into a Proactive Streaming Assistant | [Paper](https://arxiv.org/abs/2505.05467) | [Code](https://github.com/apple/ml-streambridge) | Apple出品，将离线Video-LLM无缝转换为流式主动助手，memory buffer+round-decayed压缩策略支持长上下文多轮交互，解耦轻量activation模型实现持续主动响应，NeurIPS 2025 |
 | 2024-11 | VideoLLM Knows When to Speak: Enhancing Time-Sensitive Video Comprehension with Video-Text Duet Interaction Format | [Paper](https://arxiv.org/abs/2411.17991) | [Code](https://github.com/yellow-binary-tree/MMDuet) | 提出Video-Text Duet互动格式，让VideoLLM感知说话时机以提升时序视频理解 |
