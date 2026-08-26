@@ -83,6 +83,8 @@
 | Date | Title | Paper | Code | Comment |
 |------|-------|-------|------|---------|
 | 2026-08 | AVA-Encoder: Towards Agent-Native Video Representation Learning | [Paper](https://arxiv.org/abs/2608.12313) | - | 面向 Agent 的视频表征学习，通过 Agentic Video Auto-Encoder 将视频转换为知识图谱(KG)并重构回视频，使创意智能体能理解、查询和编辑结构化电影内容；较最强基线提升 20.7 个百分点，并发布电影级 KG 数据集与重建评测基准 |
+| 2026-08 | StreamFlow: Dynamic Memory Flows for Streaming Video Understanding | [Paper](https://arxiv.org/abs/2608.10949) | - | 提出高效的视觉记忆框架，通过轻量的动态感知中期记忆在视觉编码前过滤时序冗余，并结合潜在长期记忆将历史视频压缩为可访问的视觉隐变量；生成时以注意力引导的检索机制按需注入相关视觉证据，StreamingBench 达 67.73%，VAS 提升 59.1%，端到端延迟与峰值内存分别降低 50.4% 和 21.1% |
+| 2026-08 | StreamArena: Toward Continuous, Interactive, and Long-Horizon Agentic Streaming Video Understanding | [Paper](https://arxiv.org/abs/2608.05703) | - | 面向小时级、交互式流式视频理解的评测基准，含 243 个全长视频（平均 88.8 分钟）与 3,646 条人工标注开放式问答，覆盖实时感知、历史回溯、主动交互与多模态工具使用；并提出两层架构 StreamMind，前端独立调度低延迟交互与主动监测，后端异步构建持久多模态记忆并执行历史回忆与外部检索 |
 | 2026-07 | Open-AoE: An Open Egocentric Manipulation Dataset and Toolchain for Embodied Learning | [Paper](https://arxiv.org/abs/2607.14183) | [Code](https://github.com/ant-research/Open-AoE) | 开源以自我为中心操控数据集与工具链，含2000+小时操控视频，500+位贡献者采集，提供手部姿态、相机轨迹与原子动作标注，覆盖从手机采集到VLA/世界模型训练的全流程 |
 | 2026-07 | Vidu S1: A Real-Time Interactive Video Generation Model | [Paper](https://arxiv.org/abs/2607.03118) | [Demo](https://vidu.com/vidu-stream) | 实时交互视频生成，支持语音控制数字角色，540p下最高42FPS无限长度生成，消费级GPU即可运行 |
 | 2026-06 | LiveStarPro: Proactive Streaming Video Understanding with Hierarchical Memory | [Paper](https://arxiv.org/abs/2606.17798) | [Code](https://github.com/sotayang/LiveStarPro) | 层次化记忆的主动流式视频理解，在连续视频流中自主决策何时发声 |
