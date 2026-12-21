@@ -31,6 +31,7 @@
 
 | Date | Title | Paper | Code | Comment |
 |------|-------|-------|------|---------|
+| 2026-12 | AICC Bench: Do Full-Duplex Assistants Search When Needed and Deliver Correct Answers in Time? | [Paper](https://arxiv.org/abs/2612.30293) | [Code](https://huggingface.co/datasets/sungguk/aicc-bench/tree/main/scripts) | 全双工语音交互基准，根据助手此前检索到的证据评估本轮是否需要再次检索，并衡量用户再次开口前能否听到正确答案。 |
 | 2026-03 | MIBench: Evaluating LMMs on Multimodal Interaction | [Paper](https://arxiv.org/abs/2603.13427) | - | 面向多模态交互能力的综合评测基准，10000+ 视觉-文本上下文对，覆盖32个任务，从视觉/文本信息溯源和联合协同三个维度分级评估LMM的识别、理解与推理能力 |
 | 2025-03 | ViSpeak: Visual Instruction Feedback in Streaming Videos | [Paper](https://arxiv.org/abs/2503.12769) | - | 提出视觉指令反馈任务，使模型从视觉内容中感知手势等指令并主动发起交互；定义 7 个关键子任务，发布 ViSpeak-Instruct 训练集与 ViSpeak-Bench 评测集，并推出达到 GPT-4o 级性能的流式视频理解模型 |
 | 2024-11 | StreamingBench: Assessing the Gap for MLLMs to Achieve Streaming Video Understanding | [Paper](https://arxiv.org/abs/2411.03628) | - | 首个面向 MLLM 流式视频理解能力的综合评测基准，从实时视觉理解、全源理解和上下文理解三个维度，覆盖 18 个任务、900 视频与 4500 条人工标注问答；实验表明 Gemini 1.5 Pro 和 GPT-4o 等最先进模型仍显著低于人类水平 |
